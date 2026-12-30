@@ -1,0 +1,50 @@
+/* Colours: taken from the red and black logo */
+:root{--red:#b80000;--dark:#111;--soft:#f7f1f1;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "Bricolage Grotesque",system-ui,sans-serif;color:var(--dark);background:var(--white)}
+a{color:var(--red)}
+section{max-width:960px;margin:auto;padding:56px 20px 8px}
+h2{font-size:2rem;margin:0 0 16px;border-left:8px solid var(--red);padding-left:12px}
+h3{margin:0 0 4px}
+
+/* Header */
+.top{position:sticky;top:0;z-index:5;background:var(--white);display:flex;justify-content:space-between;align-items:center;padding:8px 20px;border-bottom:4px solid var(--red);flex-wrap:wrap}
+.logo{height:44px;width:auto;display:block}
+nav a{margin-left:18px;text-decoration:none;font-weight:800;color:var(--dark)}
+nav a:hover{color:var(--red)}
+.menu{display:none;font-size:1.6rem;background:none;border:0;cursor:pointer}
+@media(max-width:700px){.menu{display:block}nav{display:none;width:100%;padding:8px 0}nav.open{display:block}nav a{display:block;margin:0;padding:10px 0}}
+
+/* Hero */
+.hero{min-height:80vh;display:flex;align-items:center;background:linear-gradient(90deg,rgba(90,0,0,.9),rgba(0,0,0,.35)),url(images/hero.jpg) center 55%/cover}
+.hero-text{max-width:960px;margin:auto;padding:40px 20px;color:#fff;width:100%}
+.hero h1{font-size:clamp(3rem,12vw,6rem);line-height:.95;margin:8px 0 16px}
+.hero p{max-width:480px}
+.kicker{text-transform:uppercase;letter-spacing:.15em;font-weight:800}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 22px;font-weight:800;text-decoration:none;border:2px solid var(--red);margin:8px 8px 0 0}
+.hero .btn{background:#fff;color:var(--red);border-color:#fff}
+.btn.ghost{background:none;color:#fff;border-color:#fff}
+
+/* About */
+.two{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.goals{margin:0;padding:16px 16px 16px 32px;background:var(--soft)}
+
+/* Services */
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.cards div{background:var(--dark);color:#fff;padding:20px;border-top:6px solid var(--red)}
+.cards p{margin:0}
+.wide{width:100%;max-height:360px;object-fit:cover;margin-top:12px;display:block}
+
+/* Videos */
+.videos{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.slot{background:var(--soft);aspect-ratio:9/16;max-height:420px;display:grid;place-items:center;font-weight:800;color:var(--red);border:2px dashed var(--red)}
+
+/* Team */
+.team{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.team figure{margin:0;background:var(--soft)}
+.team img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.team figcaption{padding:8px;font-size:.9rem;line-height:1.3;border-top:4px solid var(--red)}
+.team b{display:block}
+
+footer{margin-top:56px;background:var(--dark);color:#fff;text-align:center;padding:20px;border-top:6px solid var(--red)}
